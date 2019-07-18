@@ -13,9 +13,12 @@ Welcome to the machine-learning-using-k8s wiki!
 ## Single node training
 
 * Do port forward
-
   ```
   kubectl port-forward -n kubeflow `kubectl get pods -n kubeflow --selector=app=mnist -o jsonpath='{.items[0].metadata.name}' --field-selector=status.phase=Running` 8500:8500
+  ```
+* Run inference:
+  ```
+  python samples/mnist/inference/tensorflow/inference_client.py --endpoint http://localhost:8500/v1/models/mnist:predict
   ```
 
 ## Distributed training
