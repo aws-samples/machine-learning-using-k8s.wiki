@@ -10,6 +10,13 @@ Welcome to the machine-learning-using-k8s wiki!
 
 ## Jupyter notebook
 
+* Do port forward:
+  ```
+  kubectl port-forward svc/centraldashboard -n kubeflow 8080:80
+  ```
+* Access localhost:8080 in a browser to show KubeFlow central dashboard
+* Click on Notebooks
+
 ## Single node training
 
 * Do port forward
