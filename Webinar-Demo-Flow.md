@@ -33,6 +33,11 @@
 ## Single node training
 
 * Follow the steps from https://github.com/aws-samples/machine-learning-using-k8s/blob/master/docs/mnist/inference/tensorflow.md to run inference engine
+* Deploy serving components:
+  ```
+  ks apply default -c ${TF_SERVING_SERVICE}
+  ks apply default -c ${TF_SERVING_DEPLOYMENT}
+  ```
 * Show that the pods are running:
   ```
   kubectl get pods -n kubeflow --selector=app=mnist
@@ -44,6 +49,10 @@
 * Run inference:
   ```
   python samples/mnist/inference/tensorflow/inference_client.py --endpoint http://localhost:8500/v1/models/mnist:predict
+  ```
+* Delete serving components:
+  ```
+  ks apply delete -c ${TF_SERVING_DEPLOYMENT}
   ```
 
 ## Distributed training
