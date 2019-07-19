@@ -24,6 +24,8 @@ Welcome to the machine-learning-using-k8s wiki!
 * Connect
 * Create a new notebook (top right)
 * Python3
+* Copy the code from https://github.com/aws-samples/machine-learning-using-k8s/blob/master/samples/mnist/training/tensorflow/mnist.py
+* Delete last two lines
 
 ## Single node training
 
