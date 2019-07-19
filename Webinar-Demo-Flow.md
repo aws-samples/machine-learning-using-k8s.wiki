@@ -1,5 +1,3 @@
-# Webinar Demo Flow
-
 ## KubeFlow demo
 
 * Explain `kfapp/aws_config/cluster_config.sh` for GPUs
