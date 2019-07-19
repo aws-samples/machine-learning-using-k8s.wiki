@@ -52,7 +52,7 @@
   ```
 * Delete serving components:
   ```
-  ks apply delete -c ${TF_SERVING_DEPLOYMENT}
+  ks delete -c ${TF_SERVING_DEPLOYMENT}
   ```
 
 ## Distributed training
