@@ -16,6 +16,14 @@ Welcome to the machine-learning-using-k8s wiki!
   ```
 * Access localhost:8080 in a browser to show KubeFlow central dashboard
 * Click on Notebooks
+* Create new server
+* Specify the name
+* Change the CPU
+* Spawn server
+* Wait for it complete
+* Connect
+* Create a new notebook (top right)
+* Python3
 
 ## Single node training
 
