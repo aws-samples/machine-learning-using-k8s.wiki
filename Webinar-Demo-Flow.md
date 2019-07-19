@@ -32,6 +32,11 @@
 
 ## Single node training
 
+* Follow the steps from https://github.com/aws-samples/machine-learning-using-k8s/blob/master/docs/mnist/inference/tensorflow.md to run inference engine
+* Show that the pods are running:
+  ```
+  kubectl get pods -n kubeflow --selector=app=mnist
+  ```
 * Do port forward
   ```
   kubectl port-forward -n kubeflow `kubectl get pods -n kubeflow --selector=app=mnist -o jsonpath='{.items[0].metadata.name}' --field-selector=status.phase=Running` 8500:8500
