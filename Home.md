@@ -18,14 +18,18 @@ Welcome to the machine-learning-using-k8s wiki!
 * Click on Notebooks
 * Create new server
 * Specify the name
-* Change the CPU
+* Change the CPU (for faster processing)
 * Spawn server
 * Wait for it complete
-* Connect
+* `Connect`
 * Create a new notebook (top right)
 * Python3
 * Copy the code from https://github.com/aws-samples/machine-learning-using-k8s/blob/master/samples/mnist/training/tensorflow/mnist.py
+* Change `args = parser.parse_args()` to `args = parser.parse_args(args=[])`
+* Run
 * Delete last two lines
+* Run
+* Show the output
 
 ## Single node training
 
