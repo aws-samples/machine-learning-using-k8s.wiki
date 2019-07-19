@@ -48,6 +48,7 @@
 
 ## Distributed training
 
+* Walk through https://github.com/aws-samples/machine-learning-using-k8s/blob/master/docs/imagenet/training/tensorflow-horovod.md
 
 ## Optional
 
