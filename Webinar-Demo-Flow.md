@@ -56,6 +56,8 @@
 
 * Walk through https://github.com/aws-samples/machine-learning-using-k8s/blob/master/docs/imagenet/training/tensorflow-horovod.md
   * Explain `EXEC` command, specifically `batch_size`, `num_batches`, `display_every`
+* Show FSx Lustre
+  * Show S3 backing bucket
 * Show the logs
   ```
   kubectl -n kubeflow logs -f ${POD_NAME}
