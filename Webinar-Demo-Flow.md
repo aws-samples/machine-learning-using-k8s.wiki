@@ -6,11 +6,10 @@
 
 ## Jupyter notebook
 
-* Do port forward:
+* Get ingress port:
   ```
-  kubectl port-forward svc/centraldashboard -n kubeflow 8080:80
+  kubectl get ingress -n istio-system
   ```
-* Access localhost:8080 in a browser to show KubeFlow central dashboard
 * Click on Notebooks
 * Create new server
 * Specify the name
