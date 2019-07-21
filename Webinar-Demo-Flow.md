@@ -18,6 +18,7 @@
   ```
   kubectl get ingress -n istio-system
   ```
+* Use the IP address
 * Click on Notebooks
 * Create new server
 * Specify the name
