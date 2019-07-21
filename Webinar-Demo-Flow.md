@@ -3,6 +3,10 @@
 * Explain `kfapp/aws_config/cluster_config.sh` for GPUs
 * Explain `kfapp/aws_config/cluster_features.sh` for private access, disable endpoint, control/data plane logging
 * In `kfapp/env.sh`, explain `KUBEFLOW_COMPONENTS` and disabling of ALB and ingress controllers
+* Show config:
+  ```
+  kubectl config get-contexts
+  ```
 * Show GPUs
   ```
   kubectl get nodes "-o=custom-columns=NAME:.metadata.name,MEMORY:.status.allocatable.memory,CPU:.status.allocatable.cpu,GPU:.status.allocatable.nvidia\.com/gpu"
